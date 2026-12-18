@@ -1,0 +1,4 @@
+#!/bin/sh
+# Test runner for columnar-db-engine
+make -C tests clean && make -C tests all
+./tests/columnar_test ./tests/data_storage_test ./tests/vector_processor_test ./tests/memory_manager_test ./tests/compression_test
